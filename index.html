@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <ul
+        style="
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 20px;
+        "
+        class="navToggle"
+      >
+        <li>Home</li>
+        <li>screen</li>
+        <li>contact</li>
+      </ul>
+
+      <button onclick="toggleNavbar()">toggle</button>
+    </div>
+    <br /><br />
+
+    <form action="">
+      <input type="text" placeholder="enter name" class="name" />
+      <input type="password" placeholder="enter password" class="password" />
+      <button onclick="submitForm(event)">submit</button>
+    </form>
+
+    <br /><br />
+    <div style="width: 200px; height: 200px">
+      <img src="images/biryani.jpg" alt="biryani" />
+      <h1>Biryani</h1>
+      <h5 class="item">Quantity 0</h5>
+      <button onclick="addToCart()">add to cart</button>
+    </div>
+
+    <br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+    <div>
+      <div>
+        <input type="text" placeholder="search product" class="search" />
+        <button onclick="searchProducts()">Search</button>
+      </div>
+      <h3 class="SP">Search Product:</h3>
+      <ul class="products"></ul>
+    </div>
+
+    <p class="text">heloo guys</p>
+
+    <button onclick="scrollToTop()">Scroll to Top</button> <br /><br />
+
+    <input
+      type="file"
+      name="upload"
+      id="upload"
+      onchange="updateProfilePicture()"
+    />
+    <br /><br />
+    <img src="" alt="no image found" id="img" width="100px" height="100px" />
+
+    <script src="script.js"></script>
+  </body>
+</html>
